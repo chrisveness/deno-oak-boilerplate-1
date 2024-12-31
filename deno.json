@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "start": "deno run -N server.js"
+  },
+  "imports": {
+    "@oak/oak": "jsr:@oak/oak@^16"
+  },
+  "lock": false
+}
